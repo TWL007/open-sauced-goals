@@ -1,117 +1,117 @@
 [
   {
     "full_name": "CosmosMind-ai/RSI-Harness",
-    "stargazers_count": 295,
+    "stargazers_count": 296,
     "open_issues_count": 6,
-    "forks_count": 33
+    "forks_count": 34
   },
   {
     "full_name": "paperclipai/paperclip",
-    "stargazers_count": 118656,
-    "open_issues_count": 6800,
-    "forks_count": 19764
+    "stargazers_count": 119394,
+    "open_issues_count": 6970,
+    "forks_count": 19898
   },
   {
     "full_name": "aliyun/ossfs",
-    "stargazers_count": 812,
-    "open_issues_count": 1,
+    "stargazers_count": 813,
+    "open_issues_count": 0,
     "forks_count": 163
   },
   {
     "full_name": "apache/maka",
-    "stargazers_count": 6027,
-    "open_issues_count": 304,
-    "forks_count": 585
+    "stargazers_count": 6031,
+    "open_issues_count": 290,
+    "forks_count": 588
   },
   {
     "full_name": "AprilNEA/OpenLogi",
-    "stargazers_count": 26412,
-    "open_issues_count": 750,
-    "forks_count": 1030
+    "stargazers_count": 26535,
+    "open_issues_count": 771,
+    "forks_count": 1041
   },
   {
     "full_name": "microsoft/tgrep",
-    "stargazers_count": 3527,
+    "stargazers_count": 3546,
     "open_issues_count": 1,
     "forks_count": 147
   },
   {
     "full_name": "rui314/mold",
-    "stargazers_count": 17786,
-    "open_issues_count": 235,
+    "stargazers_count": 17790,
+    "open_issues_count": 244,
     "forks_count": 595
   },
   {
     "full_name": "public-apis/public-apis",
-    "stargazers_count": 502413,
-    "open_issues_count": 3094,
-    "forks_count": 56654
+    "stargazers_count": 502922,
+    "open_issues_count": 3213,
+    "forks_count": 56806
   },
   {
     "full_name": "mvdan/sh",
-    "stargazers_count": 9234,
+    "stargazers_count": 9240,
     "open_issues_count": 46,
-    "forks_count": 466
+    "forks_count": 467
   },
   {
     "full_name": "Leonxlnx/taste-skill",
-    "stargazers_count": 124047,
-    "open_issues_count": 40,
-    "forks_count": 8395
+    "stargazers_count": 125469,
+    "open_issues_count": 17,
+    "forks_count": 8494
   },
   {
     "full_name": "chrislusf/gleam",
-    "stargazers_count": 3568,
+    "stargazers_count": 3569,
     "open_issues_count": 38,
     "forks_count": 291
   },
   {
     "full_name": "husklet/husklet",
-    "stargazers_count": 245,
+    "stargazers_count": 244,
     "open_issues_count": 0,
     "forks_count": 6
   },
   {
     "full_name": "daeuniverse/daed",
-    "stargazers_count": 2041,
+    "stargazers_count": 2040,
     "open_issues_count": 52,
-    "forks_count": 279
+    "forks_count": 280
   },
   {
     "full_name": "Blinue/Magpie",
-    "stargazers_count": 16692,
+    "stargazers_count": 16738,
     "open_issues_count": 115,
-    "forks_count": 841
+    "forks_count": 847
   },
   {
     "full_name": "dgraph-io/ristretto",
     "stargazers_count": 7017,
-    "open_issues_count": 28,
-    "forks_count": 470
+    "open_issues_count": 29,
+    "forks_count": 472
   },
   {
     "full_name": "omnigent-ai/omnigent",
-    "stargazers_count": 11626,
-    "open_issues_count": 2643,
-    "forks_count": 1962
+    "stargazers_count": 11676,
+    "open_issues_count": 2703,
+    "forks_count": 1974
   },
   {
     "full_name": "memcached/memcached",
-    "stargazers_count": 14316,
-    "open_issues_count": 145,
+    "stargazers_count": 14317,
+    "open_issues_count": 143,
     "forks_count": 3351
   },
   {
     "full_name": "Project-N-E-K-O/N.E.K.O",
-    "stargazers_count": 3302,
-    "open_issues_count": 148,
-    "forks_count": 385
+    "stargazers_count": 3313,
+    "open_issues_count": 132,
+    "forks_count": 388
   },
   {
     "full_name": "st-tech/ppf-contact-solver",
-    "stargazers_count": 4631,
+    "stargazers_count": 4633,
     "open_issues_count": 106,
-    "forks_count": 352
+    "forks_count": 354
   },
   {
     "full_name": "aliyun/credentials-go",
@@ -121,13 +121,13 @@
   },
   {
     "full_name": "apache/pulsar",
-    "stargazers_count": 15374,
-    "open_issues_count": 529,
-    "forks_count": 3804
+    "stargazers_count": 15376,
+    "open_issues_count": 537,
+    "forks_count": 3807
   },
   {
     "full_name": "samber/mo",
-    "stargazers_count": 3437,
+    "stargazers_count": 3440,
     "open_issues_count": 26,
     "forks_count": 126
   },
@@ -139,39 +139,39 @@
   },
   {
     "full_name": "can1357/oh-my-pi",
-    "stargazers_count": 40291,
-    "open_issues_count": 1297,
-    "forks_count": 4700
+    "stargazers_count": 40501,
+    "open_issues_count": 1360,
+    "forks_count": 4739
   },
   {
     "full_name": "omacom/omarchy",
-    "stargazers_count": 47919,
-    "open_issues_count": 7414,
-    "forks_count": 6383
+    "stargazers_count": 48093,
+    "open_issues_count": 7529,
+    "forks_count": 6451
   },
   {
     "full_name": "tahayvr/omarchist",
-    "stargazers_count": 798,
+    "stargazers_count": 799,
     "open_issues_count": 0,
     "forks_count": 23
   },
   {
     "full_name": "jdx/mise",
-    "stargazers_count": 36708,
-    "open_issues_count": 22,
-    "forks_count": 1561
+    "stargazers_count": 36794,
+    "open_issues_count": 2,
+    "forks_count": 1566
   },
   {
     "full_name": "EverMind-AI/MSA",
-    "stargazers_count": 3521,
+    "stargazers_count": 3520,
     "open_issues_count": 4,
     "forks_count": 229
   },
   {
     "full_name": "MemPalace/mempalace",
-    "stargazers_count": 60779,
-    "open_issues_count": 829,
-    "forks_count": 7682
+    "stargazers_count": 60810,
+    "open_issues_count": 838,
+    "forks_count": 7686
   },
   {
     "full_name": "acrlabs/simkube",
